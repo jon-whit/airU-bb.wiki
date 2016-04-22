@@ -1,1 +1,1 @@
-[AirU Toolchain Activity Diagram](Documents/Toolchain Activity Diagram.png)
+![](Documents/Toolchain Activity Diagram.png)
