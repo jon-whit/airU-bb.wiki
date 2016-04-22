@@ -1,7 +1,10 @@
 ### Toolchain File Descriptions
-* `data-gather.py` -
+* `data-gather.py` - Collects the data from the various sensors onboard the AirU station, and writes the sample to the appropriate destination depending on the operation mode of the station. In *Field Mode* the data will be written to an internal database and uploaded at a later time. In *Lab Mode* the data will be appended to a file under the current time and date and can be accessed via USB at some later time.
+
 * `data-upload.py` -
+
 * `data-clean.py` -
+
 
 ***
 
