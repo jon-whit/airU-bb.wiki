@@ -13,4 +13,6 @@
 * NTP - **N**etwork **T**ime **P**rotocol
 * HWCLK - Hardware Clock
 * SysCLK - System Clock
+
+The software toolchain for an AirU station consists of the three scripts described above. Each one of these scripts run independently of the others and at a particular interval. An additional script is used at startup to synchronize time between the external hardware clock, and the system clock. This way the system time is synchronized between power cycles. An overview of this process is shown below:
 ![](https://github.com/jon-whit/airU-bb/blob/feature/rtc-support/Documents/Toolchain%20Activity%20Diagram.png)
