@@ -9,4 +9,8 @@
 ***
 
 ### Toolchain Execution Process
+#### Index Terms
+* NTP - **N**etwork **T**ime **P**rotocol
+* HWCLK - Hardware Clock
+* SysCLK - System Clock
 ![](https://github.com/jon-whit/airU-bb/blob/feature/rtc-support/Documents/Toolchain%20Activity%20Diagram.png)
