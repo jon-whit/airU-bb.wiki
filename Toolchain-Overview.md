@@ -1,9 +1,9 @@
 ### Toolchain File Descriptions
-* `data-gather.py` - Collects the data from the various sensors onboard the AirU station, and writes the sample to the appropriate destination depending on the operation mode of the station. In *Field Mode* the data will be written to an internal database and uploaded at a later time. In *Lab Mode* the data will be appended to a file under the current time and date and can be accessed via USB at some later time.
+* `data-gather.py` (Cron)- Collects the data from the various sensors onboard the AirU station, and writes the sample to the appropriate destination depending on the operation mode of the station. In *Field Mode* the data will be written to an internal database and uploaded at a later time. In *Lab Mode* the data will be appended to a file under the current time and date and can be accessed via USB at some later time.
 
-* `data-upload.py` - Compliments the 'data-gather.py' script, uploading any data samples that have not already been uploaded.
+* `data-upload.py` (Cron)- Compliments the 'data-gather.py' script, uploading any data samples that have not already been uploaded.
 
-* `data-clean.py` - Serves as a janitorial support script, cleaning up any stale database entries which have already been uploaded.
+* `data-clean.py` (Anacron)- Serves as a janitorial support script, cleaning up any stale database entries which have already been uploaded.
 
 
 ***
