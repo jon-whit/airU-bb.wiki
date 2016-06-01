@@ -15,4 +15,4 @@
 * SysCLK - System Clock
 
 The software toolchain for an AirU station consists of the three scripts described above. The `data-gather.py` and `data-upload.py` scripts are designed to run *continuously* by the Cron scheduler at some rate. The `data-clean.py` script is designed to run *periodically* by the Anacron scheduluer over a much longer period of time. An additional script is used at startup to synchronize time between an external hardware clock (which runs despite power loss) and the system clock (which stops counting in the event of power loss), which ensures that time is not lost between power cycles. An overview of this process is shown below:
-![](https://github.com/jon-whit/airU-bb/blob/Documents/Toolchain%20Activity%20Diagram.png)
+![](https://github.com/jon-whit/airU-bb/blob/master/Documents/Toolchain%20Activity%20Diagram.png)
