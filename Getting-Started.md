@@ -10,9 +10,7 @@ Each AirU station currently supports two modes of operation, *lab* and *field* m
 Field mode is the operation mode which uploads data to our [AirU web service][1]. In this mode, we assume you have properly followed the [setup](#setup) instructions with your station(s).
 
 ####Lab Mode
-Our first revision of AirU stations was originally designed to operate soin Lab mode was created because a need was identified to calibrate stations in laboratory environments. In these types of environments, a connection to the internet is often difficult to come by. 
-
-
+Our first revision of AirU stations was originally designed to operate solely in Field mode. Lab mode was created because a need was identified to calibrate stations or analyze air quality in laboratory environments. Lab mode is intended to be used for applications where an internet connection is unnecessary or difficult to acquire. 
 
 
 Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](Toolchain Overview#toolchain-execution-process) page.
