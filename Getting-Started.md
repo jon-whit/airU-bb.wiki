@@ -1,5 +1,7 @@
 ###Setup
 
+----
+
 ###Modes of Operation
 Each AirU station currently supports two modes of operation, *lab* and *field* mode. The mode of the station can be set by toggling the operation mode switch (shown below) between these two modes. These two modes are outlined in more detail below.
 
