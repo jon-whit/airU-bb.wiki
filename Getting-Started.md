@@ -1,5 +1,7 @@
 ###Setup
+
 **TODO**: Fill this section out.
+
 ----
 
 ###Modes of Operation
