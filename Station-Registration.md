@@ -16,9 +16,6 @@ To ensure a successful registration process, please use the checklist below to e
 3. [Log-in][2] to your AirU account
 4. [Register][3] the station by inputting the Station ID field.
 
-### Registration Process
-TODO: Add system-level sequence diagram for developers.
-
 [1]: http://air.eng.utah.edu/
 [2]: http://air.eng.utah.edu/#/modal/login/
 [3]: http://air.eng.utah.edu/#/config/register/
