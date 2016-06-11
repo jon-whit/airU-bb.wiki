@@ -14,7 +14,7 @@ Field mode is the operation mode which uploads data to our [AirU web service][1]
 ####Lab Mode
 Our first revision of AirU stations was originally designed to operate solely in Field mode. Lab mode was created because a need was identified to calibrate stations or analyze air quality in laboratory environments. Lab mode is intended to be used for applications where an internet connection is unnecessary or difficult to acquire.
 
-In this mode of operation, air quality samples are written to a CSV file with a file name of the form `"%m-%d-%Y.csv"`. These files are stored on a partition of the air station which appears as a USB Mass Storage Device (equivalent of a thumb-drive) when the device is plugged into a computer.
+In this mode of operation, air quality samples are written to a CSV file with a file name of the form `"%m-%d-%Y.csv"`. These files are stored on a partition of the air station which appears as a USB Mass Storage Device (i.e. a thumb-drive) when the device is plugged into a computer.
 
 ----
 
