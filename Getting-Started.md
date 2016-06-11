@@ -6,4 +6,4 @@ Each AirU station currently supports two modes of operation, *lab* and *field* m
 ####Field Mode
 
 
-Fore more information on the execution flow, please see 
+Fore more information on the execution process flow, please see 
