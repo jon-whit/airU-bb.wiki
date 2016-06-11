@@ -14,6 +14,7 @@ Our first revision of AirU stations was originally designed to operate solely in
 
 In this mode of operation, air quality samples are written to a CSV file with a file name of the form `"%m-%d-%Y.csv"`. These files are stored on a partition of the air station which appears as a USB Mass Storage Device when the device is plugged into a computer.
 
+----
 
 Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](Toolchain Overview#toolchain-execution-process) page.
 
