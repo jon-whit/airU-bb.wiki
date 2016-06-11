@@ -1,1 +1,3 @@
-TODO: Fill this out
+###Modes of Operation
+####Lab Mode
+####Field Mode
