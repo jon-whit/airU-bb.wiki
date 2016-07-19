@@ -4,3 +4,4 @@
 ```*/90 * * * * python /root/GitHub/airU-bb/data-upload.py``` - Uploads any data collected in *Field mode* which has not been uploaded yet (occurs every 90 minutes).
 
 ### Anacron Job(s)
+```365	10	cron.clean	--report	python /root/GitHub/airU-bb/data-clean.py``` - Cleans any residual data (occurs every year).
