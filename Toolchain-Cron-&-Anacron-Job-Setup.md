@@ -1,6 +1,8 @@
 ### Cron Job(s)
-```*/1 * * * * python /root/GitHub/airU-bb/data-gather.py``` - Samples the sensor (occurs every minute).
+```*/1 * * * * python /root/GitHub/airU-bb/data-gather.py```
+Samples the sensor (occurs every minute).
 
-```*/90 * * * * python /root/GitHub/airU-bb/data-upload.py``` - Uploads any data collected in *Field mode* which has not been uploaded yet (occurs every 90 minutes).
+```*/90 * * * * python /root/GitHub/airU-bb/data-upload.py```
+Uploads any data collected in *Field mode* which has not been uploaded yet (occurs every 90 minutes).
 
 ### Anacron Job(s)
