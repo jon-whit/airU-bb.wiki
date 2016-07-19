@@ -1,4 +1,6 @@
 ### Cron Job(s)
+To add the system Cron Jobs for the toolchain, enter the `crontab -e` command at the stations terminal interface and add the following entries:
+
 ```*/1 * * * * python /root/GitHub/airU-bb/data-gather.py``` - Samples the sensor (occurs every minute).
 
 ```*/90 * * * * python /root/GitHub/airU-bb/data-upload.py``` - Uploads any data collected in *Field mode* which has not been uploaded yet (occurs every 90 minutes).
