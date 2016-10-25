@@ -90,4 +90,4 @@ Finally, set the GPSd options using the *`dpkg-reconfigure`* command by followin
 
 ---
 
-#### Toolchain Cron & Anacron Tab Setup
+#### Toolchain Cron & Anacron Job Setup
