@@ -22,5 +22,25 @@ Finally, we need to actually enable the service so it starts each time as the sy
 systemctl enable rtc-ds1307.service
 ```
 ####Station Registration
+We're going to create a service that will register the system on boot up.
+
+To start, create a directory and copy the [`register-station.sh`](https://github.com/jon-whit/airU-bb/blob/develop/system/register-station.sh) script into that directory:
+
+```
+cp register-station.sh /usr/local/bin/register-station.sh
+```
+
+Next, we'll create a service that will get started on boot, and execute the script we just created. To do this, copy the [`register-station.service`](https://github.com/jon-whit/airU-bb/blob/develop/system/register-station.service) into the *systemd* system services directory:
+
+```
+cp register-station.service /lib/systemd/system/register-station.service
+```
+
+Finally, we need to actually enable the service so it starts each time as the system boots:
+
+```
+systemctl enable register-station.service
+```
+
 ####GPS Daemon
 ###Mounted Partitions
