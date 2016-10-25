@@ -1,6 +1,13 @@
 ###Dependencies
 ###System Startup Services
 ####Clock Initialization
+Create a service that will run each time the BeagleBone Black boots up. To start, create a directory and copy the 'clock_init.sh' script into that directory:
+
+```
+mkdir /usr/share/rtc_ds1307
+cp clock_init.sh /usr/share/rtc_ds1307/clock_init.sh
+```
+
 ####Station Registration
 ####GPS Daemon
 ###Mounted Partitions
