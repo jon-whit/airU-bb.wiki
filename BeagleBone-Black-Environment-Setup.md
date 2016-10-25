@@ -13,7 +13,7 @@ To install these, issue the command:
 
 ```
 sudo apt-get update
-sudo apt-get install build-essentials python-dev python-smbus anacron gpsd gpsd-clients
+sudo apt-get install build-essential python-dev python-smbus anacron gpsd gpsd-clients
 ```
 
 #### Python Packages (through PIP)
