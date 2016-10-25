@@ -30,6 +30,15 @@ You can install these easily using the [`requirements.txt`](https://github.com/j
 pip install -r requirements.txt
 ```
 
+#### Latest Source
+Download the latest software stack for the devices by cloning this repository:
+
+```
+mkdir /root/GitHub
+cd /root/GitHub
+git clone https://github.com/jon-whit/airU-bb.git
+```
+
 ---
 
 ###System Startup Services
