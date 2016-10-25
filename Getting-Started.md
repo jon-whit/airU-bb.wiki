@@ -21,6 +21,6 @@ In this mode of operation, air quality samples are written to a CSV file with a 
 
 ----
 
-Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](../Toolchain Overview#toolchain-execution-process) page.
+Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](Toolchain Overview#toolchain-execution-process) page.
 
 [1]: http://air.eng.utah.edu/
