@@ -1,4 +1,35 @@
 ###Dependencies
+#### APT Packages
+The following Apt packages are necessary for the system to operate properly:
+
+* `build-essential`
+* `python-dev`
+* `python-smbus`
+* `anacron`
+* `gpsd`
+* `gpsd-clients`
+
+To install these, issue the command:
+
+```
+sudo apt-get update
+sudo apt-get install build-essentials python-dev python-smbus anacron gpsd gpsd-clients
+```
+
+#### Python Packages (through PIP)
+A few non-default Python packages need to be installed:
+* `Adafruit_BBIO`
+* `Adafruit_GPIO`
+* `Adafruit_BMP`
+* `Adafruit_DHT`
+* `pyserial`
+
+You can install these easily using the [`requirements.txt`](https://github.com/jon-whit/airU-bb/blob/develop/requirements.txt) file provided:
+
+```
+pip install -r requirements.txt
+```
+
 ###System Startup Services
 ####Clock Initialization
 We're going to create a service that will synchronize the system time on system boot up. 
@@ -43,4 +74,3 @@ systemctl enable register-station.service
 ```
 
 ####GPS Daemon
-###Mounted Partitions
