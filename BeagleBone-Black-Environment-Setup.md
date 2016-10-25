@@ -74,3 +74,12 @@ systemctl enable register-station.service
 ```
 
 ####GPS Daemon
+The Debian load on the Beagle Bone Black doesn’t use the `/etc/init.d/gpsd` file out of the box to start and stop the GPS daemon. It uses the default `/lib/systemd/system/gpsd.service` file to start and stop the daemon.
+
+The problem with this is the gpsd.service file does not use the information in the `/etc/default/gpsd` file, which contains the configuration information for the GPS daemon.
+
+To fix this, simply replace the gpsd.service file with the [`gpsd.service`](https://github.com/jon-whit/airU-bb/blob/develop/system/gpsd.service) file provided in this repository:
+
+```
+cp gpsd.service /lib/systemd/system/gpsd.service
+```
