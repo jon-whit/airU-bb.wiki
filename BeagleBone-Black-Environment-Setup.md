@@ -1,5 +1,6 @@
 ###Dependencies
 ###System Startup Services
-####GPS Daemon
+####Clock Initialization
 ####Station Registration
+####GPS Daemon
 ###Mounted Partitions
