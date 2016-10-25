@@ -1,6 +1,7 @@
 ###Setup
 
-**TODO**: Fill this section out.
+* **Team members** (developers working on AirU) - Take a look at the [BeagleBone Black Environment Setup](../BeagleBone-Black-Environment-Setup) page.
+* **Community members** (anyone who has purchased a device) - Please take a look at the [Station Registration](../Station-Registration) page to find instructions on how to register your device(s).  Also, read about the [Modes of Operation](#Modes-of-Operation) below.
 
 ----
 
@@ -20,6 +21,6 @@ In this mode of operation, air quality samples are written to a CSV file with a 
 
 ----
 
-Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](Toolchain Overview#toolchain-execution-process) page.
+Fore more information on the execution process flow as a whole, please see the [Toolchain Overview](../Toolchain Overview#toolchain-execution-process) page.
 
 [1]: http://air.eng.utah.edu/
