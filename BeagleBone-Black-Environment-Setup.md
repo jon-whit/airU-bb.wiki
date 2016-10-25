@@ -29,7 +29,7 @@ You can install these easily using the [`requirements.txt`](https://github.com/j
 ```
 pip install -r requirements.txt
 ```
-
+---
 ###System Startup Services
 ####Clock Initialization
 We're going to create a service that will synchronize the system time on system boot up. 
@@ -83,3 +83,5 @@ To fix this, simply replace the gpsd.service file with the [`gpsd.service`](http
 ```
 cp gpsd.service /lib/systemd/system/gpsd.service
 ```
+
+Finally, set the GPSd options using the *`dpkg-reconfigure`* command by following the **"Setting the gpsd options guide"** section [linked here](http://tinkernow.com/2015/02/beaglebone-black-gpsd-setup-debian/).
