@@ -109,4 +109,4 @@ To add the system Cron Jobs for the toolchain, enter the `crontab -e` command at
 ##### Anacron Job(s)
 To add the system Anacron Job(s) for the toolchain, append the entries below (omitting the descriptions) to the `/etc/anacrontab` file:
 
-```365	10	cron.clean	--report	python /root/GitHub/airU-bb/data-clean.py``` - Cleans any residual data (occurs every year).
+```365	10	cron.clean	run-parts --report	python /root/GitHub/airU-bb/data-clean.py``` - Cleans any residual data (occurs every year).
