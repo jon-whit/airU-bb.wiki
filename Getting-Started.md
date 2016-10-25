@@ -1,6 +1,6 @@
 ###Setup
 
-* **Team members** (developers working on AirU) - Take a look at the [BeagleBone Black Environment Setup](BeagleBone-Black-Environment-Setup) page.
+* **Team members** Assembling new devices? - Take a look at the [BeagleBone Black Environment Setup](BeagleBone-Black-Environment-Setup) page.
 * **Community members** (anyone who has purchased a device) - Please take a look at the [Station Registration](Station-Registration) page to find instructions on how to register your device(s).  Also, read about the [Modes of Operation](#Modes-of-Operation) below.
 
 ----
