@@ -68,13 +68,13 @@ We're going to create a service that will register the system on boot up.
 To start, create a directory and copy the [`register-station.sh`](https://github.com/jon-whit/airU-bb/blob/develop/system/register-station.sh) script into that directory:
 
 ```
-cp register-station.sh /usr/local/bin/register-station.sh
+cp register-station.sh /usr/local/bin/
 ```
 
 Next, we'll create a service that will get started on boot, and execute the script we just created. To do this, copy the [`register-station.service`](https://github.com/jon-whit/airU-bb/blob/develop/system/register-station.service) into the *systemd* system services directory:
 
 ```
-cp register-station.service /lib/systemd/system/register-station.service
+cp register-station.service /lib/systemd/system/
 ```
 
 Finally, we need to actually enable the service so it starts each time as the system boots:
@@ -91,7 +91,7 @@ The problem with this is the gpsd.service file does not use the information in t
 To fix this, simply replace the gpsd.service file with the [`gpsd.service`](https://github.com/jon-whit/airU-bb/blob/develop/system/gpsd.service) file provided in this repository:
 
 ```
-cp gpsd.service /lib/systemd/system/gpsd.service
+cp gpsd.service /lib/systemd/system/
 ```
 
 Finally, set the GPSd options using the *`dpkg-reconfigure`* command by following the **"Setting the gpsd options"** guide section [linked here](http://tinkernow.com/2015/02/beaglebone-black-gpsd-setup-debian/). In (Step 3), set the device to `/dev/ttyO2` instead of `/dev/ttyO4`.
